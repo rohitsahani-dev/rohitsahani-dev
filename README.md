@@ -1,66 +1,192 @@
-![PersonalSignature04](https://github.com/user-attachments/assets/1108ff71-394b-4c61-a2da-58aec9d7fdae)
+<div align="center">
 
 # Rohit Sahani
 
-BIC Student | Aspiring Python & AI Developer  
+### Python Developer · AI Enthusiast · Web Developer
+
+Building practical applications and exploring the possibilities of AI.
+
+<br/>
+
+<a href="https://rohit-sahani-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="mailto:rohit.sahani.dev@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/rohitsahani-dev">
+  <img src="https://img.shields.io/badge/GITHUB-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=rohitsahani-dev&style=flat-square&color=2563EB&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
 
-## 🚀 Profile
-A motivated student with a strong interest in Python programming and artificial intelligence. Focused on building a solid technical foundation, improving problem-solving skills, and developing real-world projects.
+## 👨‍💻 About Me
+
+Hi, I'm **Rohit Sahani**, an undergraduate Computer Science student at **Biratnagar International College, Nepal**.
+
+I'm passionate about software development, Artificial Intelligence, and creating useful digital products.
+
+- 🐍 Working with Python and JavaScript.
+- 🌐 Building responsive web applications.
+- 🤖 Exploring AI, LLMs, and machine learning.
+- ⚙️ Experimenting with APIs, databases, and backend development.
+- 🚀 Turning ideas into functional projects.
 
 ---
 
-## 🚀 Live Portfolio
+## 🚀 Featured Projects
+
+<p>A selection of my web development projects.</p>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ KOSÉLI
+
+A luxury fashion e-commerce website concept.
+
+<a href="https://kosell-eosin.vercel.app/">Explore Project →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🍽️ TASTORA
+
+A modern restaurant and food website concept.
+
+<a href="https://tastora-beta.vercel.app/">Explore Project →</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ✍️ ALPIN Writing Co.
+
+A premium writing instruments storefront.
+
+<a href="https://alpin-writer.vercel.app/">Explore Project →</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🏡 EstateX
+
+A modern real estate website concept.
+
+<a href="https://estatex-x.vercel.app/">Explore Project →</a>
+
+</td>
+</tr>
+</table>
+
+### 💻 Other Projects
+
+| Project | Description |
+|---|---|
+| **TokenTrim** | LLM cost optimization and workload analysis platform. |
+| **MarginIQ** | SaaS project focused on business margin analysis. |
+| **ScamShield AI** | AI-focused scam detection project. |
+| **Weather Application** | Weather application using APIs, PHP, and MySQL caching. |
+| **Himalayan Kitchen** | Modern restaurant website concept. |
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
 
 <p>
-  👉 <a href="https://rohit-sahani-portfolio.vercel.app/">Visit My Portfolio Website</a>
+  <img src="https://skillicons.dev/icons?i=python,js,java,cs,html,css" />
+</p>
+
+### Frameworks & Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs" />
+</p>
+
+### Databases & Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,firebase,supabase,git,github,vscode,vercel" />
+</p>
+
+### AI Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Google%20AI%20Studio-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative%20AI-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/LLM%20Integration-111827?style=flat-square" />
 </p>
 
 ---
 
-## 🛠️ Technical Focus
-- Python Programming  
-- Data Structures & Algorithms (Basics)  
-- Artificial Intelligence & Machine Learning (Fundamentals)  
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rohitsahani-dev&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohitsahani-dev&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=rohitsahani-dev&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
-## 📌 Current Goals
-- Strengthen core programming skills in Python  
-- Build practical AI-related projects  
-- Develop consistent and efficient problem-solving ability  
+## 🎯 Currently Focusing On
+
+- Strengthening Python and software development fundamentals.
+- Learning practical AI engineering.
+- Exploring LLMs and AI-powered applications.
+- Improving backend and database development.
+- Building better, more reliable software.
 
 ---
 
 ## 🎓 Education
-- Bachelor’s (BCS), Biratnagar International College  
-- +2 Completed from BKVM  
+
+**Biratnagar International College (BIC)**  
+Undergraduate Computer Science Student · Nepal
 
 ---
 
-## 📍 Location
-Biratnagar-12, Morang, Nepal  
+<div align="center">
 
----
+## 🐍 Contribution Activity
 
-## 🎯 Interests
-- Artificial Intelligence & Technology  
-- Problem Solving  
-- Table Tennis  
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/rohitsahani-dev/rohitsahani-dev/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/rohitsahani-dev/rohitsahani-dev/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake"
+      src="https://raw.githubusercontent.com/rohitsahani-dev/rohitsahani-dev/output/github-snake.svg"
+      width="100%" />
+  </picture>
+</p>
 
----
 
-## 📂 Projects
-> Currently building projects — updates coming soon  
+### Let's Connect
 
----
+<a href="https://rohit-sahani-portfolio.vercel.app/">Portfolio</a> ·
+<a href="https://github.com/rohitsahani-dev">GitHub</a> ·
+<a href="mailto:rohit.sahani.dev@gmail.com">Email</a>
 
-## 📫 Contact
-- Email: rohit.sahani.dev@gmail.com  
-- Phone: +977 9824350906  
+<br/><br/>
 
----
+*Building · Learning · Experimenting · Improving*
 
-## ⚠️ Note
-This profile is actively being developed as I continue learning and building in Python and AI.
+</div>
