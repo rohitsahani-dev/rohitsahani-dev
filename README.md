@@ -25,6 +25,13 @@ Building practical applications and exploring the possibilities of AI.
 </div>
 
 ---
+## 💻 Developer Terminal
+
+<p align="center">
+  <img src="./assets/developer-terminal.svg"
+       alt="Rohit Sahani Cyberpunk Developer Terminal"
+       width="100%">
+</p>
 
 ## 👨‍💻 About Me
 
