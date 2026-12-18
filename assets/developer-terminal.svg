@@ -1,31 +1,68 @@
 
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430">
-  <rect width="900" height="430" rx="18" fill="#0d1117"/>
-  <rect x="1" y="1" width="898" height="428" rx="18" fill="none" stroke="#30363d"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#080b14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
 
-  <path d="M1 58 H899" stroke="#30363d"/>
+  <rect width="900" height="460" rx="18" fill="url(#background)"/>
+  <rect x="1" y="1" width="898" height="458" rx="17" fill="none" stroke="#263449"/>
 
-  <circle cx="27" cy="29" r="7" fill="#ff5f57"/>
-  <circle cx="51" cy="29" r="7" fill="#febc2e"/>
-  <circle cx="75" cy="29" r="7" fill="#28c840"/>
+  <path d="M1 55 H899" stroke="#263449"/>
 
-  <text x="450" y="35" fill="#8b949e" font-family="monospace" font-size="14" text-anchor="middle">rohit@github: ~/developer-profile</text>
+  <circle cx="27" cy="28" r="7" fill="#ff5f57"/>
+  <circle cx="51" cy="28" r="7" fill="#febc2e"/>
+  <circle cx="75" cy="28" r="7" fill="#28c840"/>
 
-  <g font-family="monospace" font-size="19">
-    <text x="35" y="105" fill="#3fb950">$ whoami</text>
-    <text x="35" y="137" fill="#ffffff">Rohit Sahani</text>
+  <text x="450" y="33" fill="#94a3b8" text-anchor="middle" font-family="monospace" font-size="14">ROHIT.DEV — TERMINAL</text>
 
-    <text x="35" y="183" fill="#3fb950">$ cat about.txt</text>
-    <text x="35" y="215" fill="#c9d1d9">Computer Science Student</text>
-    <text x="35" y="245" fill="#c9d1d9">Python Developer | AI Enthusiast | Web Developer</text>
+  <rect x="28" y="76" width="844" height="354" rx="12" fill="#0b1220" stroke="#243247"/>
 
-    <text x="35" y="291" fill="#3fb950">$ ls skills/</text>
-    <text x="35" y="323" fill="#58a6ff">python/ javascript/ html/ css/ java/ csharp/</text>
+  <g font-family="monospace" font-size="16">
+    <text x="50" y="111" fill="#22d3ee">rohit@developer</text>
+    <text x="205" y="111" fill="#64748b">~</text>
+    <text x="225" y="111" fill="#e2e8f0">$ whoami</text>
 
-    <text x="35" y="369" fill="#3fb950">$ echo "Building something new..."</text>
-    <text x="35" y="401" fill="#ffffff">Building something new...</text>
+    <text x="50" y="151" fill="#f8fafc" font-size="25" font-weight="bold">Rohit Sahani</text>
+    <text x="50" y="179" fill="#94a3b8">Python Developer / AI Enthusiast / Web Developer</text>
+
+    <text x="50" y="221" fill="#22d3ee">rohit@developer</text>
+    <text x="205" y="221" fill="#64748b">~</text>
+    <text x="225" y="221" fill="#e2e8f0">$ cat current_focus.txt</text>
+
+    <text x="50" y="255" fill="#a5b4fc">[01]</text>
+    <text x="105" y="255" fill="#cbd5e1">Python &amp; Software Development</text>
+
+    <text x="50" y="283" fill="#a5b4fc">[02]</text>
+    <text x="105" y="283" fill="#cbd5e1">Artificial Intelligence &amp; LLMs</text>
+
+    <text x="50" y="311" fill="#a5b4fc">[03]</text>
+    <text x="105" y="311" fill="#cbd5e1">Modern Web Applications</text>
+
+    <text x="50" y="353" fill="#22d3ee">rohit@developer</text>
+    <text x="205" y="353" fill="#64748b">~</text>
+    <text x="225" y="353" fill="#e2e8f0">$ echo $STATUS</text>
+
+    <text x="50" y="389" fill="#4ade80" filter="url(#glow)">● BUILDING &amp; LEARNING</text>
+    <text x="50" y="414" fill="#64748b" font-size="13">Session active — always exploring new ideas.</text>
   </g>
 
-  <rect x="35" y="412" width="11" height="3" fill="#3fb950"/>
+  <rect x="490" y="376" width="10" height="19" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+
+  <rect x="28" y="445" width="844" height="3" rx="2" fill="url(#accent)"/>
 </svg>
